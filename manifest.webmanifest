@@ -1,0 +1,20 @@
+{
+  "name": "Quiz Supervisore di Sala Pratica",
+  "short_name": "Quiz Supervisore",
+  "description": "Quiz installabile e utilizzabile offline per il Supervisore di Sala Pratica.",
+  "lang": "it",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0f1419",
+  "theme_color": "#0f1419",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

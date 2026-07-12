@@ -1,4 +1,4 @@
-const CACHE_NAME = 'quiz-supervisore-v2';
+const CACHE_NAME = 'quiz-supervisore-v3';
 const APP_SHELL = [
   './',
   './index.html',
@@ -6,7 +6,8 @@ const APP_SHELL = [
   './icon.svg',
   './css/style.css',
   './js/questions.js',
-  './js/app.js'
+  './js/app.js',
+  './js/enhancements.js'
 ];
 
 self.addEventListener('install', event => {
